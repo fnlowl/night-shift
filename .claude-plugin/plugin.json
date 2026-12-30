@@ -1,0 +1,12 @@
+{
+  "name": "night-shift",
+  "description": "14 jobs a small online store can hand to an AI agent with fnlowl: quizzes, popups, surveys, emails, A/B tests and funnel checks. Everything is a draft until a person approves it.",
+  "author": {
+    "name": "fnlowl",
+    "url": "https://fnlowl.com"
+  },
+  "homepage": "https://github.com/fnlowl/night-shift",
+  "repository": "https://github.com/fnlowl/night-shift",
+  "license": "MIT",
+  "keywords": ["fnlowl", "lead-capture", "ecommerce", "shopify", "popup", "quiz", "email", "mcp"]
+}

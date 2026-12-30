@@ -1,0 +1,16 @@
+{
+  "name": "fnlowl",
+  "owner": {
+    "name": "fnlowl",
+    "url": "https://fnlowl.com"
+  },
+  "description": "Agent skills from fnlowl for small online stores.",
+  "plugins": [
+    {
+      "name": "night-shift",
+      "source": "./",
+      "description": "14 store jobs for an AI agent with fnlowl. Everything is a draft until a person approves it.",
+      "category": "marketing"
+    }
+  ]
+}
