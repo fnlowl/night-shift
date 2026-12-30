@@ -10,6 +10,9 @@ dashboard.
 Each job is an agent skill: a folder with a `SKILL.md` your agent follows and a
 `references/research.md` with the sources behind its settings.
 
+Read the walkthrough:
+[Night Shift: 14 free Claude skills for store marketing, with a setup tutorial](https://fnlowl.com/articles/night-shift-claude-skills-store-marketing/).
+
 | # | Job | What your agent does | Uses |
 |---|---|---|---|
 | 1 | [product-finder-quiz](skills/product-finder-quiz/) | Builds a quiz that recommends a product and collects the email | quiz |
